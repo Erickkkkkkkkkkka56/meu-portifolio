@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Oswald", sans-serif;
+    background: #F8FAFC;
+    color: #1E293B;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+.inicio{
+    background: #0F172A;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,.25);
+}
+
+.cabecalho{
+    display: flex;
+    list-style: none;
+    margin-right: 30px;
+    gap: 10px;
+}
+
+.cabecalho a{
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 18px;
+    transition: .3s;
+    border-radius: 8px;
+}
+
+.cabecalho a:hover{
+    background: #2563EB;
+}
+
+.main{
+    width: 100%;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    padding: 10%;
+    background: linear-gradient(135deg,#0F172A,#1E3A8A);
+}
+
+.main h1{
+    color: white;
+    font-size: 62px;
+    margin-bottom: 20px;
+}
+
+.main p{
+    color: #93C5FD;
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.botao,.botao2,.botaohome{
+    background: #2563EB;
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: .3s;
+    box-shadow: 0 5px 15px rgba(37,99,235,.35);
+}
+
+.botao:hover,.botao2:hover,.botaohome:hover{
+    background: #1D4ED8;
+    transform: translateY(-5px);
+}
+
+.main a{
+    text-decoration: none;
+    color: white;
+}
+
+.sobre{
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    padding: 100px 10%;
+    flex: 1;
+}
+
+.sobre div{
+    flex: 1;
+}
+
+.sobre h2{
+    font-size: 45px;
+    color: #2563EB;
+    margin-bottom: 20px;
+}
+
+.sobre p{
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.sobre img{
+    width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+    transition: .4s;
+}
+
+.sobre img:hover{
+    transform: scale(1.04);
+}
+
+.word{
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.word h2{
+    color: #2563EB;
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.word h3{
+    color: #0F172A;
+    font-size: 28px;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    padding-left: 10px;
+    border-left: 5px solid #2563EB;
+    text-decoration: none;
+}
+
+.word p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.word ul{
+    padding-left: 30px;
+    margin: 15px 0;
+}
+
+.word li{
+    margin-bottom: 10px;
+}
+
+.meu{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.botaohome{
+    position: static;
+}
+
+footer{
+    width: 100%;
+    background: #0F172A;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    margin-top: auto;
+}
+
+footer a{
+    color: #60A5FA;
+    text-decoration: none;
+    transition: .3s;
+}
+
+footer a:hover{
+    color: white;
+}
+
+@media(max-width:1050px){
+    .main{
+        text-align: center;
+        justify-content: center;
+    }
+
+    .main h1{
+        font-size: 46px;
+    }
+
+    .main p{
+        font-size: 20px;
+    }
+
+    .sobre{
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 8%;
+    }
+
+    .sobre img{
+        width: 320px;
+    }
+
+    .word{
+        margin: 20px;
+        padding: 30px;
+    }
+
+    .meu{
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media(max-width:768px){
+    .cabecalho{
+        margin-right: 10px;
+        gap: 0;
+    }
+
+    .cabecalho a{
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .main h1{
+        font-size: 36px;
+    }
+
+    .main p{
+        font-size: 18px;
+    }
+
+    .sobre img{
+        width: 260px;
+    }
+
+    .word h2{
+        font-size: 30px;
+    }
+
+    .word h3{
+        font-size: 22px;
+    }
+
+    .word p,.word li{
+        font-size: 16px;
+    }
+
+    .botao,.botao2,.botaohome{
+        width: 100%;
+        max-width: 300px;
+    }
+}
